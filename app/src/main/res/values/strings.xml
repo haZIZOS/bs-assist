@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BS Assist</string>
+    <string name="assist_desc">Injects touch gestures for the assist overlay.</string>
+</resources>
